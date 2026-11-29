@@ -234,6 +234,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 2076 | [Process Restricted Friend Requests](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) |
 
 ## Greedy
@@ -535,6 +536,7 @@
 |---:|---------|------|
 | 1254 | [Number of Closed Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) |
 | 1569 | [Number of Ways to Reorder Array to Get Same BST](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst.java) |
+| 2076 | [Process Restricted Friend Requests](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) |
 | 3619 | [Count Islands With Total Value Divisible by K](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3619-count-islands-with-total-value-divisible-by-k.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3619-count-islands-with-total-value-divisible-by-k.java) |
 
 <!-- LEETGITSYNC:END -->
