@@ -15,6 +15,7 @@
 | 860 | [Lemonade Change](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/860-lemonade-change.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/860-lemonade-change.java) |
 | 1254 | [Number of Closed Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) |
 | 1352 | [Product of the Last K Numbers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1352-product-of-the-last-k-numbers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1352-product-of-the-last-k-numbers.java) |
+| 1357 | [Apply Discount Every n Orders](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1357-apply-discount-every-n-orders.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1357-apply-discount-every-n-orders.java) |
 | 1477 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java) |
 | 1524 | [Number of Sub-arrays With Odd Sum](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1524-number-of-sub-arrays-with-odd-sum.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1524-number-of-sub-arrays-with-odd-sum.java) |
 | 1569 | [Number of Ways to Reorder Array to Get Same BST](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst.java) |
@@ -177,6 +178,7 @@
 | # | Problem | File |
 |---:|---------|------|
 | 1352 | [Product of the Last K Numbers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1352-product-of-the-last-k-numbers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1352-product-of-the-last-k-numbers.java) |
+| 1357 | [Apply Discount Every n Orders](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1357-apply-discount-every-n-orders.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1357-apply-discount-every-n-orders.java) |
 
 ## Divide and Conquer
 
@@ -267,6 +269,7 @@
 |---:|---------|------|
 | 3 | [Longest Substring Without Repeating Characters](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3-longest-substring-without-repeating-characters.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3-longest-substring-without-repeating-characters.java) |
 | 1096 | [Brace Expansion II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1096-brace-expansion-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1096-brace-expansion-ii.java) |
+| 1357 | [Apply Discount Every n Orders](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1357-apply-discount-every-n-orders.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1357-apply-discount-every-n-orders.java) |
 | 1477 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java) |
 | 1658 | [Minimum Operations to Reduce X to Zero](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1658-minimum-operations-to-reduce-x-to-zero.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1658-minimum-operations-to-reduce-x-to-zero.java) |
 | 1807 | [Evaluate the Bracket Pairs of a String](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1807-evaluate-the-bracket-pairs-of-a-string.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1807-evaluate-the-bracket-pairs-of-a-string.java) |
