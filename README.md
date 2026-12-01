@@ -78,6 +78,7 @@
 |---:|---------|------|
 | 34 | [Find First and Last Position of Element in Sorted Array](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/34-find-first-and-last-position-of-element-in-sorted-array.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/34-find-first-and-last-position-of-element-in-sorted-array.java) |
 | 633 | [Sum of Square Numbers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/633-sum-of-square-numbers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/633-sum-of-square-numbers.java) |
+| 1201 | [Ugly Number III](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) |
 | 1477 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java) |
 | 1658 | [Minimum Operations to Reduce X to Zero](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1658-minimum-operations-to-reduce-x-to-zero.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1658-minimum-operations-to-reduce-x-to-zero.java) |
 | 2089 | [Find Target Indices After Sorting Array](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2089-find-target-indices-after-sorting-array.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2089-find-target-indices-after-sorting-array.java) |
@@ -145,6 +146,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 1201 | [Ugly Number III](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) |
 | 1569 | [Number of Ways to Reorder Array to Get Same BST](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst.java) |
 | 1621 | [Number of Sets of K Non-Overlapping Line Segments](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1621-number-of-sets-of-k-non-overlapping-line-segments.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1621-number-of-sets-of-k-non-overlapping-line-segments.java) |
 
@@ -219,6 +221,12 @@
 | 3483 | [Unique 3-Digit Even Numbers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3483-unique-3-digit-even-numbers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3483-unique-3-digit-even-numbers.java) |
 | 3886 | [Sum of Sortable Integers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3886-sum-of-sortable-integers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3886-sum-of-sortable-integers.java) |
 
+## Euclidean Algorithm
+
+| # | Problem | File |
+|---:|---------|------|
+| 1201 | [Ugly Number III](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) |
+
 ## Fermat's Little Theorem
 
 | # | Problem | File |
@@ -238,6 +246,12 @@
 |---:|---------|------|
 | 2076 | [Process Restricted Friend Requests](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) |
+
+## Greatest Common Divisor
+
+| # | Problem | File |
+|---:|---------|------|
+| 1201 | [Ugly Number III](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) |
 
 ## Greedy
 
@@ -292,6 +306,18 @@
 | 3947 | [Maximum Number of Items From Sale II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3947-maximum-number-of-items-from-sale-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3947-maximum-number-of-items-from-sale-ii.java) |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) |
 
+## Inclusion-Exclusion Principle
+
+| # | Problem | File |
+|---:|---------|------|
+| 1201 | [Ugly Number III](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) |
+
+## Least Common Multiple
+
+| # | Problem | File |
+|---:|---------|------|
+| 1201 | [Ugly Number III](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) |
+
 ## Math
 
 | # | Problem | File |
@@ -300,6 +326,7 @@
 | 462 | [Minimum Moves to Equal Array Elements II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/462-minimum-moves-to-equal-array-elements-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/462-minimum-moves-to-equal-array-elements-ii.java) |
 | 633 | [Sum of Square Numbers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/633-sum-of-square-numbers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/633-sum-of-square-numbers.java) |
 | 836 | [Rectangle Overlap](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/836-rectangle-overlap.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/836-rectangle-overlap.java) |
+| 1201 | [Ugly Number III](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) |
 | 1352 | [Product of the Last K Numbers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1352-product-of-the-last-k-numbers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1352-product-of-the-last-k-numbers.java) |
 | 1401 | [Circle and Rectangle Overlapping](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1401-circle-and-rectangle-overlapping.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1401-circle-and-rectangle-overlapping.java) |
 | 1524 | [Number of Sub-arrays With Odd Sum](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1524-number-of-sub-arrays-with-odd-sum.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1524-number-of-sub-arrays-with-odd-sum.java) |
@@ -352,6 +379,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 1201 | [Ugly Number III](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) |
 | 3411 | [Maximum Subarray With Equal Products](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3411-maximum-subarray-with-equal-products.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3411-maximum-subarray-with-equal-products.java) |
 
 ## Prefix Sum
