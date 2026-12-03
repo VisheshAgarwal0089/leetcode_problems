@@ -134,6 +134,7 @@
 | 301 | [Remove Invalid Parentheses](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/301-remove-invalid-parentheses.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/301-remove-invalid-parentheses.java) |
 | 1096 | [Brace Expansion II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1096-brace-expansion-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1096-brace-expansion-ii.java) |
 | 1202 | [Smallest String With Swaps](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) |
+| 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
 | 1254 | [Number of Closed Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) |
 | 3568 | [Minimum Moves to Clean the Classroom](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3568-minimum-moves-to-clean-the-classroom.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3568-minimum-moves-to-clean-the-classroom.java) |
 | 3619 | [Count Islands With Total Value Divisible by K](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3619-count-islands-with-total-value-divisible-by-k.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3619-count-islands-with-total-value-divisible-by-k.java) |
@@ -172,6 +173,7 @@
 | # | Problem | File |
 |---:|---------|------|
 | 1202 | [Smallest String With Swaps](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) |
+| 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
 | 1254 | [Number of Closed Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) |
 | 2265 | [Count Nodes Equal to Average of Subtree](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2265-count-nodes-equal-to-average-of-subtree.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2265-count-nodes-equal-to-average-of-subtree.java) |
 | 3331 | [Find Subtree Sizes After Changes](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3331-find-subtree-sizes-after-changes.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3331-find-subtree-sizes-after-changes.java) |
@@ -184,6 +186,12 @@
 |---:|---------|------|
 | 1352 | [Product of the Last K Numbers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1352-product-of-the-last-k-numbers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1352-product-of-the-last-k-numbers.java) |
 | 1357 | [Apply Discount Every n Orders](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1357-apply-discount-every-n-orders.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1357-apply-discount-every-n-orders.java) |
+
+## Directed Acyclic Graph
+
+| # | Problem | File |
+|---:|---------|------|
+| 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
 
 ## Divide and Conquer
 
@@ -247,6 +255,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
 | 2076 | [Process Restricted Friend Requests](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) |
 
@@ -531,6 +540,12 @@
 | # | Problem | File |
 |---:|---------|------|
 | 3934 | [Smallest Unique Subarray](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3934-smallest-unique-subarray.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3934-smallest-unique-subarray.java) |
+
+## Topological Sort
+
+| # | Problem | File |
+|---:|---------|------|
+| 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
 
 ## Tree
 
