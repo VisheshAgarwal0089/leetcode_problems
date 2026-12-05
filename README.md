@@ -63,6 +63,7 @@
 |---:|---------|------|
 | 22 | [Generate Parentheses](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/22-generate-parentheses.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/22-generate-parentheses.java) |
 | 301 | [Remove Invalid Parentheses](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/301-remove-invalid-parentheses.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/301-remove-invalid-parentheses.java) |
+| 967 | [Numbers With Same Consecutive Differences](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/967-numbers-with-same-consecutive-differences.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/967-numbers-with-same-consecutive-differences.java) |
 | 1096 | [Brace Expansion II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1096-brace-expansion-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1096-brace-expansion-ii.java) |
 
 ## Binary Indexed Tree
@@ -132,6 +133,7 @@
 | # | Problem | File |
 |---:|---------|------|
 | 301 | [Remove Invalid Parentheses](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/301-remove-invalid-parentheses.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/301-remove-invalid-parentheses.java) |
+| 967 | [Numbers With Same Consecutive Differences](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/967-numbers-with-same-consecutive-differences.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/967-numbers-with-same-consecutive-differences.java) |
 | 1096 | [Brace Expansion II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1096-brace-expansion-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1096-brace-expansion-ii.java) |
 | 1202 | [Smallest String With Swaps](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) |
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
