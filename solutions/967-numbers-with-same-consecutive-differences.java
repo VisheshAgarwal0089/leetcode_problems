@@ -1,29 +1,21 @@
 class Solution {
+    private void dfs(List<Integer> res,int num,int n,int k){
+        if(n==0){
+            res.add(num);
+            return;
+        }
+        int lastdigit=num%10;
+        if(lastdigit+k<=9)dfs(res,num*10+lastdigit+k,n-1,k);
+        if(lastdigit-k>=0 && k!=0)dfs(res,num*10+lastdigit-k,n-1,k);
+    }
     public int[] numsSameConsecDiff(int n, int k) {
-        List<Integer> res = new ArrayList<>();
-        Queue<Integer> queue = new LinkedList<>();
-        for (int i = 1; i <= 9; i++) {
-            queue.add(i);
+        List<Integer> list=new ArrayList<>();
+        for(int i=1;i<=9;i++){
+            dfs(list,i,n-1,k);
         }
-        int len = 1;
-        while (!queue.isEmpty() && len < n) {
-            len++;
-            int s = queue.size();
-            for (int i = 0; i < s; i++) {
-                int cur = queue.remove();
-                int lastdigit = cur % 10;
-                if (lastdigit + k <= 9)
-                    queue.add(cur * 10 + lastdigit + k);
-                if (k != 0 && lastdigit - k >= 0)
-                    queue.add(cur * 10 + lastdigit - k);
-            }
-        }
-        while (!queue.isEmpty()) {
-            res.add(queue.remove());
-        }
-        int result[] = new int[res.size()];
-        for (int i = 0; i < res.size(); i++) {
-            result[i] = res.get(i);
+        int result[]=new int[list.size()];
+        for(int i=0;i<list.size();i++){
+            result[i]=list.get(i);
         }
         return result;
     }
