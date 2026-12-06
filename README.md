@@ -134,6 +134,7 @@
 | # | Problem | File |
 |---:|---------|------|
 | 301 | [Remove Invalid Parentheses](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/301-remove-invalid-parentheses.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/301-remove-invalid-parentheses.java) |
+| 547 | [Number of Provinces](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) |
 | 967 | [Numbers With Same Consecutive Differences](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/967-numbers-with-same-consecutive-differences.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/967-numbers-with-same-consecutive-differences.java) |
 | 1096 | [Brace Expansion II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1096-brace-expansion-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1096-brace-expansion-ii.java) |
 | 1202 | [Smallest String With Swaps](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) |
@@ -176,6 +177,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 547 | [Number of Provinces](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) |
 | 1202 | [Smallest String With Swaps](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) |
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
 | 1254 | [Number of Closed Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) |
@@ -273,6 +275,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 547 | [Number of Provinces](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) |
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
 | 1971 | [Find if Path Exists in Graph](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1971-find-if-path-exists-in-graph.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1971-find-if-path-exists-in-graph.java) |
 | 2076 | [Process Restricted Friend Requests](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) |
@@ -615,6 +618,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 547 | [Number of Provinces](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) |
 | 1202 | [Smallest String With Swaps](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) |
 | 1254 | [Number of Closed Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) |
 | 1569 | [Number of Ways to Reorder Array to Get Same BST](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst.java) |
