@@ -23,6 +23,7 @@
 | 1658 | [Minimum Operations to Reduce X to Zero](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1658-minimum-operations-to-reduce-x-to-zero.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1658-minimum-operations-to-reduce-x-to-zero.java) |
 | 1807 | [Evaluate the Bracket Pairs of a String](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1807-evaluate-the-bracket-pairs-of-a-string.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1807-evaluate-the-bracket-pairs-of-a-string.java) |
 | 2089 | [Find Target Indices After Sorting Array](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2089-find-target-indices-after-sorting-array.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2089-find-target-indices-after-sorting-array.java) |
+| 2097 | [Valid Arrangement of Pairs](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) |
 | 2267 | [Check if There Is a Valid Parentheses String Path](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2267-check-if-there-is-a-valid-parentheses-string-path.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2267-check-if-there-is-a-valid-parentheses-string-path.java) |
 | 2333 | [Minimum Sum of Squared Difference](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2333-minimum-sum-of-squared-difference.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2333-minimum-sum-of-squared-difference.java) |
 | 2567 | [Minimum Score by Changing Two Elements](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2567-minimum-score-by-changing-two-elements.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2567-minimum-score-by-changing-two-elements.java) |
@@ -179,6 +180,7 @@
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
 | 1254 | [Number of Closed Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) |
 | 1971 | [Find if Path Exists in Graph](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1971-find-if-path-exists-in-graph.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1971-find-if-path-exists-in-graph.java) |
+| 2097 | [Valid Arrangement of Pairs](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) |
 | 2265 | [Count Nodes Equal to Average of Subtree](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2265-count-nodes-equal-to-average-of-subtree.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2265-count-nodes-equal-to-average-of-subtree.java) |
 | 3331 | [Find Subtree Sizes After Changes](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3331-find-subtree-sizes-after-changes.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3331-find-subtree-sizes-after-changes.java) |
 | 3619 | [Count Islands With Total Value Divisible by K](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3619-count-islands-with-total-value-divisible-by-k.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3619-count-islands-with-total-value-divisible-by-k.java) |
@@ -242,6 +244,18 @@
 |---:|---------|------|
 | 1201 | [Ugly Number III](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) |
 
+## Eulerian Circuit
+
+| # | Problem | File |
+|---:|---------|------|
+| 2097 | [Valid Arrangement of Pairs](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) |
+
+## Eulerian Path
+
+| # | Problem | File |
+|---:|---------|------|
+| 2097 | [Valid Arrangement of Pairs](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) |
+
 ## Fermat's Little Theorem
 
 | # | Problem | File |
@@ -262,6 +276,7 @@
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
 | 1971 | [Find if Path Exists in Graph](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1971-find-if-path-exists-in-graph.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1971-find-if-path-exists-in-graph.java) |
 | 2076 | [Process Restricted Friend Requests](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) |
+| 2097 | [Valid Arrangement of Pairs](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) |
 
 ## Greatest Common Divisor
@@ -443,6 +458,12 @@
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3420-count-non-decreasing-subarrays-after-k-operations.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3420-count-non-decreasing-subarrays-after-k-operations.java) |
 | 3525 | [Find X Value of Array II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3525-find-x-value-of-array-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3525-find-x-value-of-array-ii.java) |
 | 3841 | [Palindromic Path Queries in a Tree](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3841-palindromic-path-queries-in-a-tree.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3841-palindromic-path-queries-in-a-tree.java) |
+
+## Semi-Eulerian Graph
+
+| # | Problem | File |
+|---:|---------|------|
+| 2097 | [Valid Arrangement of Pairs](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) |
 
 ## Shortest Path
 
