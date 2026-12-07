@@ -8,6 +8,7 @@
 |---:|---------|------|
 | 34 | [Find First and Last Position of Element in Sorted Array](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/34-find-first-and-last-position-of-element-in-sorted-array.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/34-find-first-and-last-position-of-element-in-sorted-array.java) |
 | 75 | [Sort Colors](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/75-sort-colors.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/75-sort-colors.java) |
+| 200 | [Number of Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/200-number-of-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/200-number-of-islands.java) |
 | 435 | [Non-overlapping Intervals](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/435-non-overlapping-intervals.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/435-non-overlapping-intervals.java) |
 | 453 | [Minimum Moves to Equal Array Elements](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/453-minimum-moves-to-equal-array-elements.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/453-minimum-moves-to-equal-array-elements.java) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/462-minimum-moves-to-equal-array-elements-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/462-minimum-moves-to-equal-array-elements-ii.java) |
@@ -133,6 +134,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 200 | [Number of Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/200-number-of-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/200-number-of-islands.java) |
 | 301 | [Remove Invalid Parentheses](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/301-remove-invalid-parentheses.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/301-remove-invalid-parentheses.java) |
 | 547 | [Number of Provinces](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) |
 | 967 | [Numbers With Same Consecutive Differences](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/967-numbers-with-same-consecutive-differences.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/967-numbers-with-same-consecutive-differences.java) |
@@ -177,6 +179,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 200 | [Number of Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/200-number-of-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/200-number-of-islands.java) |
 | 547 | [Number of Provinces](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) |
 | 1202 | [Smallest String With Swaps](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) |
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
@@ -387,6 +390,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 200 | [Number of Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/200-number-of-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/200-number-of-islands.java) |
 | 835 | [Image Overlap](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/835-image-overlap.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/835-image-overlap.java) |
 | 1254 | [Number of Closed Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) |
 | 2267 | [Check if There Is a Valid Parentheses String Path](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2267-check-if-there-is-a-valid-parentheses-string-path.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2267-check-if-there-is-a-valid-parentheses-string-path.java) |
@@ -621,6 +625,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 200 | [Number of Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/200-number-of-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/200-number-of-islands.java) |
 | 547 | [Number of Provinces](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) |
 | 1202 | [Smallest String With Swaps](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) |
 | 1254 | [Number of Closed Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) |
