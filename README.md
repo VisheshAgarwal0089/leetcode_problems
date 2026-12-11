@@ -592,6 +592,7 @@
 | 3841 | [Palindromic Path Queries in a Tree](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3841-palindromic-path-queries-in-a-tree.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3841-palindromic-path-queries-in-a-tree.java) |
 | 3863 | [Minimum Operations to Sort a String](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3863-minimum-operations-to-sort-a-string.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3863-minimum-operations-to-sort-a-string.java) |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) |
+| 3983 | [Subsequence After One Replacement](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3983-subsequence-after-one-replacement.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3983-subsequence-after-one-replacement.java) |
 
 ## String Matching
 
@@ -628,6 +629,7 @@
 | 633 | [Sum of Square Numbers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/633-sum-of-square-numbers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/633-sum-of-square-numbers.java) |
 | 2472 | [Maximum Number of Non-overlapping Palindrome Substrings](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2472-maximum-number-of-non-overlapping-palindrome-substrings.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2472-maximum-number-of-non-overlapping-palindrome-substrings.java) |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2911-minimum-changes-to-make-k-semi-palindromes.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2911-minimum-changes-to-make-k-semi-palindromes.java) |
+| 3983 | [Subsequence After One Replacement](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3983-subsequence-after-one-replacement.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3983-subsequence-after-one-replacement.java) |
 
 ## Uncategorized
 
