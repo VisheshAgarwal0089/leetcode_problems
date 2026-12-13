@@ -17,6 +17,7 @@
 | 835 | [Image Overlap](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/835-image-overlap.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/835-image-overlap.java) |
 | 860 | [Lemonade Change](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/860-lemonade-change.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/860-lemonade-change.java) |
 | 994 | [Rotting Oranges](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/994-rotting-oranges.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/994-rotting-oranges.java) |
+| 997 | [Find the Town Judge](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/997-find-the-town-judge.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/997-find-the-town-judge.java) |
 | 1202 | [Smallest String With Swaps](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) |
 | 1254 | [Number of Closed Islands](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1254-number-of-closed-islands.java) |
 | 1352 | [Product of the Last K Numbers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1352-product-of-the-last-k-numbers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1352-product-of-the-last-k-numbers.java) |
@@ -292,6 +293,7 @@
 | # | Problem | File |
 |---:|---------|------|
 | 547 | [Number of Provinces](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/547-number-of-provinces.java) |
+| 997 | [Find the Town Judge](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/997-find-the-town-judge.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/997-find-the-town-judge.java) |
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
 | 1971 | [Find if Path Exists in Graph](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1971-find-if-path-exists-in-graph.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1971-find-if-path-exists-in-graph.java) |
 | 2076 | [Process Restricted Friend Requests](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) |
@@ -335,6 +337,7 @@
 | # | Problem | File |
 |---:|---------|------|
 | 3 | [Longest Substring Without Repeating Characters](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3-longest-substring-without-repeating-characters.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3-longest-substring-without-repeating-characters.java) |
+| 997 | [Find the Town Judge](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/997-find-the-town-judge.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/997-find-the-town-judge.java) |
 | 1096 | [Brace Expansion II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1096-brace-expansion-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1096-brace-expansion-ii.java) |
 | 1202 | [Smallest String With Swaps](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1202-smallest-string-with-swaps.java) |
 | 1357 | [Apply Discount Every n Orders](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1357-apply-discount-every-n-orders.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1357-apply-discount-every-n-orders.java) |
