@@ -49,6 +49,7 @@
 | 3414 | [Maximum Score of Non-overlapping Intervals](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3414-maximum-score-of-non-overlapping-intervals.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3414-maximum-score-of-non-overlapping-intervals.java) |
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3420-count-non-decreasing-subarrays-after-k-operations.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3420-count-non-decreasing-subarrays-after-k-operations.java) |
 | 3483 | [Unique 3-Digit Even Numbers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3483-unique-3-digit-even-numbers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3483-unique-3-digit-even-numbers.java) |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3500-minimum-cost-to-divide-array-into-subarrays.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3500-minimum-cost-to-divide-array-into-subarrays.java) |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java) |
 | 3524 | [Find X Value of Array I](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3524-find-x-value-of-array-i.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3524-find-x-value-of-array-i.java) |
 | 3525 | [Find X Value of Array II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3525-find-x-value-of-array-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3525-find-x-value-of-array-ii.java) |
@@ -249,6 +250,7 @@
 | 2911 | [Minimum Changes to Make K Semi-palindromes](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2911-minimum-changes-to-make-k-semi-palindromes.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2911-minimum-changes-to-make-k-semi-palindromes.java) |
 | 3041 | [Maximize Consecutive Elements in an Array After Modification](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3041-maximize-consecutive-elements-in-an-array-after-modification.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3041-maximize-consecutive-elements-in-an-array-after-modification.java) |
 | 3414 | [Maximum Score of Non-overlapping Intervals](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3414-maximum-score-of-non-overlapping-intervals.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3414-maximum-score-of-non-overlapping-intervals.java) |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3500-minimum-cost-to-divide-array-into-subarrays.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3500-minimum-cost-to-divide-array-into-subarrays.java) |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java) |
 | 3524 | [Find X Value of Array I](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3524-find-x-value-of-array-i.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3524-find-x-value-of-array-i.java) |
 | 3665 | [Twisted Mirror Path Count](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3665-twisted-mirror-path-count.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3665-twisted-mirror-path-count.java) |
@@ -386,6 +388,12 @@
 |---:|---------|------|
 | 1201 | [Ugly Number III](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) |
 
+## Li Chao Tree
+
+| # | Problem | File |
+|---:|---------|------|
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3500-minimum-cost-to-divide-array-into-subarrays.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3500-minimum-cost-to-divide-array-into-subarrays.java) |
+
 ## Math
 
 | # | Problem | File |
@@ -467,6 +475,7 @@
 | 1658 | [Minimum Operations to Reduce X to Zero](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1658-minimum-operations-to-reduce-x-to-zero.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1658-minimum-operations-to-reduce-x-to-zero.java) |
 | 2256 | [Minimum Average Difference](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2256-minimum-average-difference.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2256-minimum-average-difference.java) |
 | 3364 | [Minimum Positive Sum Subarray](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3364-minimum-positive-sum-subarray.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3364-minimum-positive-sum-subarray.java) |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3500-minimum-cost-to-divide-array-into-subarrays.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3500-minimum-cost-to-divide-array-into-subarrays.java) |
 
 ## Queue
 
