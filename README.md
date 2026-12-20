@@ -32,6 +32,7 @@
 | 2088 | [Count Fertile Pyramids in a Land](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2088-count-fertile-pyramids-in-a-land.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2088-count-fertile-pyramids-in-a-land.java) |
 | 2089 | [Find Target Indices After Sorting Array](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2089-find-target-indices-after-sorting-array.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2089-find-target-indices-after-sorting-array.java) |
 | 2097 | [Valid Arrangement of Pairs](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) |
+| 2104 | [Sum of Subarray Ranges](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2104-sum-of-subarray-ranges.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2104-sum-of-subarray-ranges.java) |
 | 2256 | [Minimum Average Difference](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2256-minimum-average-difference.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2256-minimum-average-difference.java) |
 | 2267 | [Check if There Is a Valid Parentheses String Path](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2267-check-if-there-is-a-valid-parentheses-string-path.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2267-check-if-there-is-a-valid-parentheses-string-path.java) |
 | 2295 | [Replace Elements in an Array](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2295-replace-elements-in-an-array.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2295-replace-elements-in-an-array.java) |
@@ -457,6 +458,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 2104 | [Sum of Subarray Ranges](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2104-sum-of-subarray-ranges.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2104-sum-of-subarray-ranges.java) |
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3420-count-non-decreasing-subarrays-after-k-operations.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3420-count-non-decreasing-subarrays-after-k-operations.java) |
 
 ## Number Theory
@@ -582,6 +584,7 @@
 | 1190 | [Reverse Substrings Between Each Pair of Parentheses](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1190-reverse-substrings-between-each-pair-of-parentheses.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1190-reverse-substrings-between-each-pair-of-parentheses.java) |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1541-minimum-insertions-to-balance-a-parentheses-string.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1541-minimum-insertions-to-balance-a-parentheses-string.java) |
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1614-maximum-nesting-depth-of-the-parentheses.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1614-maximum-nesting-depth-of-the-parentheses.java) |
+| 2104 | [Sum of Subarray Ranges](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2104-sum-of-subarray-ranges.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2104-sum-of-subarray-ranges.java) |
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3420-count-non-decreasing-subarrays-after-k-operations.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3420-count-non-decreasing-subarrays-after-k-operations.java) |
 | 3561 | [Resulting String After Adjacent Removals](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3561-resulting-string-after-adjacent-removals.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3561-resulting-string-after-adjacent-removals.java) |
 
