@@ -145,6 +145,12 @@
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1614-maximum-nesting-depth-of-the-parentheses.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1614-maximum-nesting-depth-of-the-parentheses.java) |
 | 2267 | [Check if There Is a Valid Parentheses String Path](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2267-check-if-there-is-a-valid-parentheses-string-path.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2267-check-if-there-is-a-valid-parentheses-string-path.java) |
 
+## Brainteaser
+
+| # | Problem | File |
+|---:|---------|------|
+| 319 | [Bulb Switcher](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/319-bulb-switcher.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/319-bulb-switcher.java) |
+
 ## Breadth-First Search
 
 | # | Problem | File |
@@ -411,6 +417,7 @@
 
 | # | Problem | File |
 |---:|---------|------|
+| 319 | [Bulb Switcher](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/319-bulb-switcher.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/319-bulb-switcher.java) |
 | 453 | [Minimum Moves to Equal Array Elements](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/453-minimum-moves-to-equal-array-elements.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/453-minimum-moves-to-equal-array-elements.java) |
 | 462 | [Minimum Moves to Equal Array Elements II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/462-minimum-moves-to-equal-array-elements-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/462-minimum-moves-to-equal-array-elements-ii.java) |
 | 633 | [Sum of Square Numbers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/633-sum-of-square-numbers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/633-sum-of-square-numbers.java) |
