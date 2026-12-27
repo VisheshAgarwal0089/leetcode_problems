@@ -447,6 +447,7 @@
 | 3870 | [Count Commas in Range](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3870-count-commas-in-range.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3870-count-commas-in-range.java) |
 | 3871 | [Count Commas in Range II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3871-count-commas-in-range-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3871-count-commas-in-range-ii.java) |
 | 3886 | [Sum of Sortable Integers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3886-sum-of-sortable-integers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3886-sum-of-sortable-integers.java) |
+| 3894 | [Traffic Signal Color](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3894-traffic-signal-color.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3894-traffic-signal-color.java) |
 
 ## Matrix
 
@@ -560,6 +561,7 @@
 | 3498 | [Reverse Degree of a String](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3498-reverse-degree-of-a-string.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3498-reverse-degree-of-a-string.java) |
 | 3561 | [Resulting String After Adjacent Removals](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3561-resulting-string-after-adjacent-removals.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3561-resulting-string-after-adjacent-removals.java) |
 | 3842 | [Toggle Light Bulbs](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3842-toggle-light-bulbs.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3842-toggle-light-bulbs.java) |
+| 3894 | [Traffic Signal Color](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3894-traffic-signal-color.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3894-traffic-signal-color.java) |
 
 ## Sliding Window
 
@@ -654,6 +656,7 @@
 | 3561 | [Resulting String After Adjacent Removals](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3561-resulting-string-after-adjacent-removals.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3561-resulting-string-after-adjacent-removals.java) |
 | 3841 | [Palindromic Path Queries in a Tree](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3841-palindromic-path-queries-in-a-tree.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3841-palindromic-path-queries-in-a-tree.java) |
 | 3863 | [Minimum Operations to Sort a String](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3863-minimum-operations-to-sort-a-string.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3863-minimum-operations-to-sort-a-string.java) |
+| 3894 | [Traffic Signal Color](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3894-traffic-signal-color.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3894-traffic-signal-color.java) |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) |
 | 3983 | [Subsequence After One Replacement](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3983-subsequence-after-one-replacement.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3983-subsequence-after-one-replacement.java) |
 
