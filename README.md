@@ -74,6 +74,7 @@
 | 3942 | [Minimum Operations to Sort a Permutation](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3942-minimum-operations-to-sort-a-permutation.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3942-minimum-operations-to-sort-a-permutation.java) |
 | 3946 | [Maximum Number of Items From Sale I](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3946-maximum-number-of-items-from-sale-i.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3946-maximum-number-of-items-from-sale-i.java) |
 | 3947 | [Maximum Number of Items From Sale II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3947-maximum-number-of-items-from-sale-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3947-maximum-number-of-items-from-sale-ii.java) |
+| 3964 | [Minimum Lights to Illuminate a Road](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3964-minimum-lights-to-illuminate-a-road.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3964-minimum-lights-to-illuminate-a-road.java) |
 
 ## Backtracking
 
@@ -504,6 +505,7 @@
 | 2256 | [Minimum Average Difference](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2256-minimum-average-difference.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2256-minimum-average-difference.java) |
 | 3364 | [Minimum Positive Sum Subarray](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3364-minimum-positive-sum-subarray.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3364-minimum-positive-sum-subarray.java) |
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3500-minimum-cost-to-divide-array-into-subarrays.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3500-minimum-cost-to-divide-array-into-subarrays.java) |
+| 3964 | [Minimum Lights to Illuminate a Road](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3964-minimum-lights-to-illuminate-a-road.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3964-minimum-lights-to-illuminate-a-road.java) |
 
 ## Queue
 
