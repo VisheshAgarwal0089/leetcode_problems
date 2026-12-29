@@ -55,6 +55,7 @@
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java) |
 | 3524 | [Find X Value of Array I](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3524-find-x-value-of-array-i.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3524-find-x-value-of-array-i.java) |
 | 3525 | [Find X Value of Array II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3525-find-x-value-of-array-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3525-find-x-value-of-array-ii.java) |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3530-maximum-profit-from-valid-topological-order-in-dag.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3530-maximum-profit-from-valid-topological-order-in-dag.java) |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3550-smallest-index-with-digit-sum-equal-to-index.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3550-smallest-index-with-digit-sum-equal-to-index.java) |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3551-minimum-swaps-to-sort-by-digit-sum.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3551-minimum-swaps-to-sort-by-digit-sum.java) |
 | 3568 | [Minimum Moves to Clean the Classroom](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3568-minimum-moves-to-clean-the-classroom.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3568-minimum-moves-to-clean-the-classroom.java) |
@@ -126,10 +127,17 @@
 |---:|---------|------|
 | 672 | [Bulb Switcher II](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/672-bulb-switcher-ii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/672-bulb-switcher-ii.java) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2897-apply-operations-on-array-to-maximize-sum-of-squares.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2897-apply-operations-on-array-to-maximize-sum-of-squares.java) |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3530-maximum-profit-from-valid-topological-order-in-dag.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3530-maximum-profit-from-valid-topological-order-in-dag.java) |
 | 3568 | [Minimum Moves to Clean the Classroom](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3568-minimum-moves-to-clean-the-classroom.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3568-minimum-moves-to-clean-the-classroom.java) |
 | 3644 | [Maximum K to Sort a Permutation](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3644-maximum-k-to-sort-a-permutation.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3644-maximum-k-to-sort-a-permutation.java) |
 | 3841 | [Palindromic Path Queries in a Tree](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3841-palindromic-path-queries-in-a-tree.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3841-palindromic-path-queries-in-a-tree.java) |
 | 3882 | [Minimum XOR Path in a Grid](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3882-minimum-xor-path-in-a-grid.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3882-minimum-xor-path-in-a-grid.java) |
+
+## Bitmask
+
+| # | Problem | File |
+|---:|---------|------|
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3530-maximum-profit-from-valid-topological-order-in-dag.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3530-maximum-profit-from-valid-topological-order-in-dag.java) |
 
 ## Bracket Sequences
 
@@ -274,6 +282,7 @@
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3500-minimum-cost-to-divide-array-into-subarrays.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3500-minimum-cost-to-divide-array-into-subarrays.java) |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.java) |
 | 3524 | [Find X Value of Array I](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3524-find-x-value-of-array-i.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3524-find-x-value-of-array-i.java) |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3530-maximum-profit-from-valid-topological-order-in-dag.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3530-maximum-profit-from-valid-topological-order-in-dag.java) |
 | 3665 | [Twisted Mirror Path Count](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3665-twisted-mirror-path-count.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3665-twisted-mirror-path-count.java) |
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.java) |
 | 3882 | [Minimum XOR Path in a Grid](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3882-minimum-xor-path-in-a-grid.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3882-minimum-xor-path-in-a-grid.java) |
@@ -330,6 +339,7 @@
 | 1971 | [Find if Path Exists in Graph](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1971-find-if-path-exists-in-graph.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1971-find-if-path-exists-in-graph.java) |
 | 2076 | [Process Restricted Friend Requests](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2076-process-restricted-friend-requests.java) |
 | 2097 | [Valid Arrangement of Pairs](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/2097-valid-arrangement-of-pairs.java) |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3530-maximum-profit-from-valid-topological-order-in-dag.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3530-maximum-profit-from-valid-topological-order-in-dag.java) |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3970-shortest-path-with-at-most-k-consecutive-identical-characters.java) |
 
 ## Greatest Common Divisor
@@ -679,6 +689,7 @@
 | # | Problem | File |
 |---:|---------|------|
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1203-sort-items-by-groups-respecting-dependencies.java) |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3530-maximum-profit-from-valid-topological-order-in-dag.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/3530-maximum-profit-from-valid-topological-order-in-dag.java) |
 
 ## Tree
 
