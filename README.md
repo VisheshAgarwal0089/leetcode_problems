@@ -100,6 +100,7 @@
 | # | Problem | File |
 |---:|---------|------|
 | 34 | [Find First and Last Position of Element in Sorted Array](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/34-find-first-and-last-position-of-element-in-sorted-array.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/34-find-first-and-last-position-of-element-in-sorted-array.java) |
+| 278 | [First Bad Version](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/278-first-bad-version.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/278-first-bad-version.java) |
 | 633 | [Sum of Square Numbers](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/633-sum-of-square-numbers.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/633-sum-of-square-numbers.java) |
 | 1201 | [Ugly Number III](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) |
 | 1477 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum.java) |
@@ -420,6 +421,12 @@
 | # | Problem | File |
 |---:|---------|------|
 | 1201 | [Ugly Number III](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/1201-ugly-number-iii.java) |
+
+## Interactive
+
+| # | Problem | File |
+|---:|---------|------|
+| 278 | [First Bad Version](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/278-first-bad-version.java) | [Java](https://github.com/VisheshAgarwal0089/leetcode_problems/blob/main/solutions/278-first-bad-version.java) |
 
 ## Least Common Multiple
 
